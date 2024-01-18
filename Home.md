@@ -48,7 +48,7 @@ _**ii) Email Configuration**_
 > This is the newest Record. It's like the blue tick you get on Twitter after verification. It adds a layer of trust to both the inbound email server and the person receiving it.
 
 
-**Cold Email:**
+# **Cold Email:**
 - Doesn't work for Low-ticket items <$500, B2C.
 - For Cold emails to work, you need to be B2B, filter out them based on industry and location, and then send 10,000 emails to them to make at least 1000 work. Any B2B, service business, Consulting... Don't do it for e-commerce it doesn't work unless it's an item worth $5000.
 - When sending don't use your root domain at any cost. Buy domains that are around yours. But remember these new domains will have a low reputation, you have to build them slowly.
@@ -75,7 +75,7 @@ you can create a Dmarc record for free. You can use EasyDMARC.com to create it h
 
 - The more tracking code you add in email HTML the more chance of getting caught by spam filters. So once you know the campaign is working use plain text.
 
-## **Email Deliverability Checklist:**
+# **Email Deliverability Checklist:**
 
 - Check Domain Configuration:
       - SPF
