@@ -1,10 +1,10 @@
-Email Deliverability Issues Faced.
-Prevention steps.
+# Email Deliverability
+
 
 
 
 It's one of the primary gauges of success regarding your cold emails and Primary Emails.
-2 factors:
+2 factors to consider:
 
 _**i. Email Reputation**_
 > How much does the inbound email server trust your email, your copy, and your Domain Reputation?
@@ -76,6 +76,36 @@ you can create a Dmarc record for free. You can use EasyDMARC.com to create it h
 - Clean your Email list using tools. Million verifier, Appsumo
 
 - The more tracking code you add in email HTML the more chance of getting caught by spam filters. So once you know the campaign is working use plain text.
+
+## **Email Deliverability Checklist:**
+
+Sender Reputation:
+- Check Domain Configuration:
+      - SPF
+      - DKIM
+      - DMARC
+- Warming up your IP
+- Spam Triggers in your content
+- Content Relevancy
+- Tracking links
+- Responsive Design according to design
+- High-Quality images with no code on it.
+- Opt-outs
+- Contact info
+- Double Opt-ins for checking and filtering fake data
+- List Cleaning (Removing inactive, invalid addresses)
+- Segmentation for high relevant targeting our audience.
+- 
+
+Sending Frequency and Timing: Avoid sending too frequently and consider recipient timezones.
+Monitor Engagement: Track metrics like open rates, click-through rates, and unsubscribes.
+Honor Unsubscribe Requests: Promptly remove recipients who unsubscribe.
+Additional Tips:
+
+Use a reputable email service provider (ESP).
+Test your emails before sending.
+Monitor and analyze your deliverability metrics.
+Stay up-to-date with spam filtering trends and best practices.
 
 
 
