@@ -1,1 +1,1 @@
-I will help you with the tools required and ensure your email deliverability. 
+I will help you with the information and operation of tools required for each process and ensure your email deliverability. 
