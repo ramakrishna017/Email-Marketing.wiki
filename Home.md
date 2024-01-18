@@ -1,8 +1,6 @@
 # Email Deliverability
 
 
-
-
 It's one of the primary gauges of success regarding your cold emails and Primary Emails.
 2 factors to consider:
 
@@ -33,13 +31,13 @@ These configurations are for taking care of Email Spam like Authentication steps
    -  DMARC -domain-based message authentication reporting and conformance. Checks for spoofing 
 > It's a Newer one. Used to see deliverability report. Uses DKIM and SPF to generate these reports.
 
-b. Inbox-level reputation (Your individual inbox level a.z.com)
+**b. Inbox-level reputation** (Your individual inbox level a.z.com)
 Warm slowly. Whatever you do you have to look like a normal Person. Tools like Mail Reach and Mail Warm help you warm up.
 - Set up Multiple inboxes by setting up different sender domains.
 - There should be variations of emails you send to multiple people. Don't send the same Emails every time you send for different people.
 - Minimum delay between emails must be at least 2 min. Normal person rate.
 
-c. IP address-level reputation (Location based)
+**c. IP address-level reputation** (Location based)
 
 
 _**ii) Email Configuration**_
