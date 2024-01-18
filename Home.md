@@ -77,7 +77,6 @@ you can create a Dmarc record for free. You can use EasyDMARC.com to create it h
 
 ## **Email Deliverability Checklist:**
 
-Sender Reputation:
 - Check Domain Configuration:
       - SPF
       - DKIM
